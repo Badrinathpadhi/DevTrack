@@ -234,18 +234,37 @@ Detailed test cases and results are recorded in [`docs/TESTING.md`](docs/TESTING
 
 ## 11. Screenshots
 
-> Place real captured screenshots inside `screenshots/` following [`docs/SCREENSHOTS.md`](docs/SCREENSHOTS.md).
+### Login Page
+![Login Page](screenshots/login.png)
 
-- Login Page: `screenshots/login.png` *(placeholder — capture after running locally)*
-- Dashboard: `screenshots/dashboard.png` *(placeholder — capture after running locally)*
-- Projects Page: `screenshots/projects.png` *(placeholder — capture after running locally)*
-- Project Details: `screenshots/project-details.png` *(placeholder — capture after running locally)*
-- Tasks Page: `screenshots/tasks.png` *(placeholder — capture after running locally)*
-- Profile Page: `screenshots/profile.png` *(placeholder — capture after running locally)*
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
 
+### Projects Page
+![Projects Page](screenshots/projects.png)
+
+### Project Details
+![Project Details](screenshots/project-details.png)
+
+### Tasks Page
+![Tasks Page](screenshots/tasks.png)
+
+### Profile Page
+![Profile Page](screenshots/profile.png)
 ## 12. Code0 AI Development Experience
 
-See [`docs/CODE0_USAGE.md`](docs/CODE0_USAGE.md) for the honest documentation template covering 5 development activities to complete using the official **Code0 VS Code Extension** (`frigga.code0`).
+Code0 was used through the official **Code0 VS Code Extension** (`frigga.code0`) with GitHub Copilot Fusion.
+
+Four development activities were completed:
+
+1. Repository architecture analysis.
+2. Authentication and security review.
+3. REST API and error handling review.
+4. Backend and frontend testing coverage review.
+
+All four activities were performed in review-only mode. No source code files were modified during these activities.
+
+Detailed prompts, findings, and outcomes are documented in [docs/CODE0_USAGE.md](docs/CODE0_USAGE.md).
 
 ## 13. Limitations
 
